@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "updated": "2026-12-11 08:43 KST",
+  "updated": "2026-12-12 08:29 KST",
   "auto_update": true,
   "selection_note": "KOPIS에서 뮤지컬 장르 확인 + 사전 지정 대형 작품 + 지정 배우 출연 확인. 배우별 회차 출연은 별도 확인 필요.",
   "stats": {
-    "candidates": 41,
-    "checked": 41,
+    "candidates": 43,
+    "checked": 43,
     "reused": 0,
     "selected": 9,
-    "not_selected": 32,
+    "not_selected": 34,
     "failures": 0,
     "limited": false,
     "genre_listing": "ok"
@@ -34,7 +34,7 @@
       "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=213984",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF302516",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "selection": "대표 작품과 KOPIS 등록 출연진 기준"
     },
     {
@@ -56,7 +56,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF302677",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "selection": "대표 작품과 KOPIS 등록 출연진 기준"
     },
     {
@@ -79,7 +79,7 @@
       "ticketUrl": "https://www.ticketlink.co.kr/product/66145",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF303043",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "selection": "대표 작품과 KOPIS 등록 출연진 기준"
     },
     {
@@ -101,7 +101,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF302015",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "selection": "대표 작품과 KOPIS 등록 출연진 기준"
     },
     {
@@ -123,7 +123,7 @@
       "ticketUrl": "https://www.ticketlink.co.kr/product/65773",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF301439",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "selection": "대표 작품과 KOPIS 등록 출연진 기준"
     },
     {
@@ -146,7 +146,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF302842",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "selection": "대표 작품과 KOPIS 등록 출연진 기준"
     },
     {
@@ -168,7 +168,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF301867",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "selection": "대표 작품과 KOPIS 등록 출연진 기준"
     },
     {
@@ -190,7 +190,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF301001",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "selection": "대표 작품과 KOPIS 등록 출연진 기준"
     },
     {
@@ -212,7 +212,7 @@
       "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214417",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF308634",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-11",
+      "verifiedOn": "2026-12-12",
       "selection": "대표 작품과 KOPIS 등록 출연진 기준"
     }
   ]
