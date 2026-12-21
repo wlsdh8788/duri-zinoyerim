@@ -1,181 +1,21 @@
 {
   "version": 1,
-  "updated": "2026-12-20 07:56 KST",
+  "updated": "2026-12-21 10:28 KST",
   "auto_update": true,
   "selection_note": "유명가수는 사이트 편집 목록 기준. KOPIS 대중음악 장르·공연명 또는 출연진 확인. 예매·출연 변경은 공식 출처 재확인.",
   "stats": {
-    "candidates": 43,
-    "checked": 43,
-    "selected": 42,
+    "candidates": 35,
+    "checked": 35,
+    "selected": 34,
     "reused": 0,
     "excluded": 1,
     "failures": 0,
     "limited": false,
     "genre_listing": "ok",
-    "pages": 16,
+    "pages": 15,
     "capped": false
   },
   "performances": [
-    {
-      "id": "kopis-PF307107",
-      "title": "DAY6 Special Concert: The Present",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "province": "서울",
-      "city": "서울 전체",
-      "place": "올림픽공원 (KSPO DOME(체조경기장))",
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307107_261120_144210.gif",
-      "artists": [
-        "DAY6"
-      ],
-      "castSummary": " ",
-      "genre": "대중음악",
-      "ticketUrl": "",
-      "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF307107",
-      "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
-      "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
-    },
-    {
-      "id": "kopis-PF303493",
-      "title": "이찬원 콘서트: 찬스 감사제: 함께여서 찬란했습니다",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "province": "경기",
-      "city": "경기 전체",
-      "place": "킨텍스 (제1전시장 5홀)",
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303493_261015_151253.jpg",
-      "artists": [
-        "이찬원"
-      ],
-      "castSummary": "이찬원",
-      "genre": "대중음악",
-      "ticketUrl": "",
-      "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF303493",
-      "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
-      "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
-    },
-    {
-      "id": "kopis-PF304645",
-      "title": "자우림 단독 콘서트: MIDNIGHT EXPRESS [서울]",
-      "start": "2026-12-18",
-      "end": "2026-12-20",
-      "province": "서울",
-      "city": "서울 전체",
-      "place": "올림픽공원 (올림픽홀)",
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304645_261028_104244.gif",
-      "artists": [
-        "자우림"
-      ],
-      "castSummary": "이선규, 김윤아, 김진만",
-      "genre": "대중음악",
-      "ticketUrl": "",
-      "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF304645",
-      "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
-      "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
-    },
-    {
-      "id": "kopis-PF300887",
-      "title": "AKMU CONCERT: 소문의 낙원 (Paradise of Rumors) [부산]",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "province": "부산",
-      "city": "부산 전체",
-      "place": "벡스코 (BEXCO) (제1전시장)",
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF300887_260914_161938.jpg",
-      "artists": [
-        "AKMU"
-      ],
-      "castSummary": "이찬혁, 이수현",
-      "genre": "대중음악",
-      "ticketUrl": "",
-      "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF300887",
-      "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
-      "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
-    },
-    {
-      "id": "kopis-PF302861",
-      "title": "LE SSERAFIM TOUR: PUREFLOW [오사카]",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "province": "해외",
-      "city": "해외 전체",
-      "place": "교세라 돔 오사카 (KYOCERA DOME OSAKA) (KYOCERA DOME OSAKA)",
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302861_261012_103309.gif",
-      "artists": [
-        "LE SSERAFIM"
-      ],
-      "castSummary": " ",
-      "genre": "대중음악",
-      "ticketUrl": "",
-      "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF302861",
-      "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
-      "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
-    },
-    {
-      "id": "kopis-PF303398",
-      "title": "영탁 단독 콘서트: TAK SHOW5 [인천]",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "province": "인천",
-      "city": "인천 전체",
-      "place": "인천남동체육관 (인천남동체육관)",
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303398_261015_103548.jpg",
-      "artists": [
-        "영탁"
-      ],
-      "castSummary": "박영탁",
-      "genre": "대중음악",
-      "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214039",
-      "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF303398",
-      "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
-      "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
-    },
-    {
-      "id": "kopis-PF304657",
-      "title": "이무진 전국투어 콘서트, 겨울 인사: From Winter [대구]",
-      "start": "2026-12-19",
-      "end": "2026-12-20",
-      "province": "대구",
-      "city": "대구 전체",
-      "place": "경북대학교 (글로벌플라자 대강당(공연장))",
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304657_261028_110903.gif",
-      "artists": [
-        "이무진"
-      ],
-      "castSummary": "이무진",
-      "genre": "대중음악",
-      "ticketUrl": "",
-      "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF304657",
-      "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
-      "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
-    },
-    {
-      "id": "kopis-PF300124",
-      "title": "Rain Tree Concert [서울]",
-      "start": "2026-12-20",
-      "end": "2026-12-20",
-      "province": "서울",
-      "city": "서울 전체",
-      "place": "예스24 원더로크홀 (예스24 원더로크홀)",
-      "posterUrl": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF300124_260904_111331.jpg",
-      "artists": [
-        "RAIN"
-      ],
-      "castSummary": " ",
-      "genre": "대중음악",
-      "ticketUrl": "",
-      "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF300124",
-      "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
-      "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
-    },
     {
       "id": "kopis-PF307400",
       "title": "장범준 겨울 공연: 나의 정원 [서울]",
@@ -193,7 +33,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF307400",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -213,7 +53,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF298473",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -233,7 +73,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF307594",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -253,7 +93,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF300915",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -273,7 +113,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF304737",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -293,7 +133,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF305472",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -313,7 +153,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF307700",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -333,7 +173,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF301701",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -353,7 +193,7 @@
       "ticketUrl": "https://www.ticketlink.co.kr/product/66555",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF304722",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -373,7 +213,7 @@
       "ticketUrl": "https://nol.yanolja.com/ticket/products/26017549",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF307880",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -393,7 +233,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF305815",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -413,7 +253,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF308489",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -433,7 +273,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF306004",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -453,7 +293,7 @@
       "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214439",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF307629",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -473,7 +313,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF305492",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -493,7 +333,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF307695",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -513,7 +353,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF301683",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -533,7 +373,7 @@
       "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214165",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF306578",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -553,7 +393,7 @@
       "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214310",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF307656",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -573,7 +413,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF307931",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -593,7 +433,7 @@
       "ticketUrl": "https://nol.yanolja.com/ticket/products/26015872",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF305664",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -613,7 +453,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF305460",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -633,7 +473,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF308213",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -653,7 +493,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF307799",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -673,7 +513,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF301684",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -693,7 +533,7 @@
       "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214071",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF305189",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -713,7 +553,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF305672",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -733,7 +573,7 @@
       "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214232",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF306015",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -753,7 +593,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF308256",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -773,7 +613,7 @@
       "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=213943",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF302528",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -793,7 +633,7 @@
       "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214290",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF306754",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -813,7 +653,7 @@
       "ticketUrl": "https://ticket.melon.com/performance/index.htm?prodId=214368",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF309127",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -833,7 +673,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF308780",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     },
     {
@@ -853,7 +693,7 @@
       "ticketUrl": "",
       "sourceUrl": "https://kopis.or.kr/mob/db/pblprfrView.do?mt20Id=PF308787",
       "sourceName": "KOPIS 공연예술통합전산망",
-      "verifiedOn": "2026-12-20",
+      "verifiedOn": "2026-12-21",
       "selection": "KOPIS 대중음악 + 지정 주요 가수·그룹 확인"
     }
   ]
