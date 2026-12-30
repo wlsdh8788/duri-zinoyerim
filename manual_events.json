@@ -67,28 +67,5 @@
     "note": "사전예매와 현장 선착순 접수. 공연별 시작시간과 좌석 조건 확인",
     "collectionMethod": "수동 확인",
     "lastVerified": "2026-11-19"
-  },
-  {
-    "id": "pyeongchang-trout-2027",
-    "title": "2027 평창송어축제",
-    "city": "평창",
-    "category": "체험",
-    "start": "2027-01-01",
-    "end": "2027-01-31",
-    "place": "평창군 진부면 오대천 일원",
-    "address": "강원특별자치도 평창군 진부면 경강로 3562",
-    "price": "유료 · 2027년 요금 확인 필요",
-    "priceType": "paid",
-    "emoji": "🐟",
-    "theme": "winter",
-    "intro": "겨울 얼음낚시와 각종 체험을 즐기는 대표 겨울축제. 2027년 상세 프로그램은 갱신 중.",
-    "highlight": "이색 체험 + 겨울 나들이",
-    "status": "세부 일정 확인 필요",
-    "sourceLabel": "한국관광공사 축제 정보",
-    "sourceUrl": "https://app.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=e79ad504-4e44-46d4-950c-cff9292665c1",
-    "mapQuery": "평창송어축제장",
-    "note": "한국관광공사에 1.1~1.31 기재. 2027년 상세내용은 변경 가능",
-    "collectionMethod": "수동 확인",
-    "lastVerified": "2026-11-19"
   }
 ]
